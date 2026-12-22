@@ -1,0 +1,1 @@
+Служебные страницы входа Firebase (`/__/auth/`) для приложений на smanuchehr.github.io: так вход через Google работает и в браузерах, которые блокируют сторонние cookie. Файлы взяты с check-raid-and-disk-platform.firebaseapp.com/__/auth/.
